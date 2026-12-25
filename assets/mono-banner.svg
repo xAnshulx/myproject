@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">MONO — Digital design, distilled</title>
+  <desc id="desc">A monochrome abstract composition of geometric forms and bold editorial typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f7f5"/>
+      <stop offset="1" stop-color="#d9d9d5"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111"/>
+      <stop offset="1" stop-color="#444"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" fill="url(#bg)"/>
+  <circle cx="1250" cy="260" r="260" fill="#bdbdb8" opacity=".28"/>
+  <ellipse cx="1120" cy="395" rx="350" ry="38" fill="#000" opacity=".12" filter="url(#shadow)"/>
+  <g transform="translate(1030 245) rotate(-11)">
+    <rect x="-250" y="-135" width="440" height="270" rx="2" fill="url(#black)"/>
+  </g>
+  <g transform="translate(1300 230) rotate(12)">
+    <rect x="-115" y="-175" width="230" height="350" fill="#f7f7f5" stroke="#aaa" stroke-width="2"/>
+    <path d="M-75 -125H75M-75 -105H35M-75 125H75" stroke="#171717" stroke-width="5" opacity=".2"/>
+  </g>
+  <circle cx="1200" cy="410" r="102" fill="#090909"/>
+  <path d="M0 64H1600" stroke="#111" stroke-opacity=".15"/>
+  <g fill="#111">
+    <text x="104" y="118" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="9">A MONOCHROME DESIGN STUDY</text>
+    <text x="96" y="260" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="800" letter-spacing="-8">MONO.</text>
+    <text x="104" y="322" font-family="Arial, Helvetica, sans-serif" font-size="29" letter-spacing="1">Digital design, distilled.</text>
+  </g>
+  <path d="M104 410H470" stroke="#111" stroke-width="2"/>
+  <text x="104" y="454" fill="#555" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="5">FORM / SPACE / FOCUS</text>
+  <text x="1490" y="474" text-anchor="end" fill="#555" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3">01 — 01</text>
+</svg>
