@@ -1,5 +1,4 @@
 :root {
-  --background: #f3f3f3;
   --panel: #ffffff;
   --text: #111111;
   --muted: #5f5f5f;
@@ -23,12 +22,6 @@ body {
   color: var(--text);
 }
 
-img {
-  max-width: 100%;
-  display: block;
-}
-
-button,
 a {
   font: inherit;
 }
@@ -60,6 +53,8 @@ a {
 }
 
 .brand {
+  color: var(--text);
+  text-decoration: none;
   font-size: 1.2rem;
   font-weight: 800;
   letter-spacing: 0.32rem;
@@ -73,26 +68,31 @@ a {
 .main-nav a {
   color: var(--text);
   text-decoration: none;
-  font-size: 0.96rem;
+  font-size: 0.85rem;
   letter-spacing: 0.08rem;
   text-transform: uppercase;
   opacity: 0.8;
+  transition: opacity 0.2s ease;
 }
 
-.nav-button,
+.main-nav a:hover {
+  opacity: 1;
+}
+
 .primary-btn,
 .secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--text);
   background: var(--text);
   color: var(--panel);
   padding: 0.9rem 1.5rem;
   border-radius: 999px;
   text-decoration: none;
-  transition: all 0.25s ease;
-  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.nav-button:hover,
 .primary-btn:hover,
 .secondary-btn:hover {
   transform: translateY(-2px);
@@ -141,31 +141,6 @@ a {
   flex-wrap: wrap;
   gap: 16px;
   margin-top: 32px;
-}
-
-.hero-stats {
-  display: flex;
-  gap: 36px;
-  margin-top: 36px;
-  flex-wrap: wrap;
-}
-
-.hero-stats div {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.hero-stats strong {
-  font-size: 1.5rem;
-  letter-spacing: -0.05em;
-}
-
-.hero-stats span {
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.12rem;
-  font-size: 0.68rem;
 }
 
 .hero-visual {
@@ -236,7 +211,9 @@ a {
 .project-card span {
   display: inline-block;
   margin-bottom: 30px;
+  font-size: 0.72rem;
   font-weight: 700;
+  letter-spacing: 0.12rem;
   color: var(--muted);
 }
 
@@ -292,22 +269,12 @@ a {
   padding-bottom: 30px;
   text-align: center;
   color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.18rem;
 }
 
-.pulse {
-  animation: pulseEffect 0.6s ease;
-}
-
-@keyframes pulseEffect {
-  0% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.04);
-  }
-  100% {
-    transform: scale(1);
-  }
+.site-footer span {
+  padding: 0 8px;
 }
 
 @media (max-width: 860px) {
@@ -351,5 +318,14 @@ a {
     width: 180px;
     height: 180px;
     transform: translate(0, 150px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
