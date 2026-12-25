@@ -6,13 +6,12 @@
 
 **A monochrome landing-page concept exploring typography, contrast, and geometric form.**
 
-[Explore the source](https://github.com/xAnshulx/myproject) · [Open the live demo](#run-locally)
+[Explore the source](https://github.com/xAnshulx/myproject) · [Run locally](#run-locally)
 
 <br/>
 
 ![HTML](https://img.shields.io/badge/HTML5-markup-111111?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-styling-555555?style=flat-square&logo=css3&logoColor=white)
-![Vanilla JS](https://img.shields.io/badge/JavaScript-no%20framework-888888?style=flat-square&logo=javascript&logoColor=white)
 ![Responsive](https://img.shields.io/badge/layout-responsive-222222?style=flat-square)
 
 </div>
