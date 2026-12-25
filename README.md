@@ -2,65 +2,48 @@
 
 <div align="center">
 
-# ANSHUL — Building What Comes Next
+# ✨ ANSHUL — Building What Comes Next ✨
 
-**AI · AGI / ASI · Quantum Computing · 3D Worlds · Creative Engineering**
+![Typing banner](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=5AD1FF&center=true&vCenter=true&width=600&lines=AI+%C2%B7+AGI+%2F+ASI;Quantum+Computing;3D+Worlds+%C2%B7+Creative+Engineering;Stay+curious.+Ship+something.+Repeat.)
 
-*A personal tech playground for experiments, big questions, and things worth building.*
-
-[Explore the site](https://github.com/xAnshulx/myproject) · [Jump to the build queue](#the-build-queue)
+[![Enter the 3D experience](https://img.shields.io/badge/%F0%9F%9A%80_Enter_the_3D_Experience-7B5CFF?style=for-the-badge)](https://xanshulx.github.io/myproject/)
 
 ![HTML](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/Vanilla%20JS-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Responsive](https://img.shields.io/badge/Responsive-111827?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Three.js](https://img.shields.io/badge/Three.js-111827?style=flat-square&logo=threedotjs&logoColor=white)
 
 </div>
 
 ---
 
-## The idea
+## 🌌 The idea
 
 I'm excited by technology that expands what people can imagine and build: modern AI, the long road toward AGI and ASI, quantum computing, and interactive 3D experiences.
 
-This site is part introduction, part playground, and part public workbench. It is meant to grow as experiments become real projects. Interests are labelled as interests; the build queue is honest about what is still missing.
+This site is part introduction, part playground, and part public workbench.
 
-## What's here
+## 🪐 What's in the 3D page
 
-- A responsive, dark, future-tech personal landing page.
-- An animated, quantum-inspired visual and CSS orbital motion.
-- Expandable cards for topics I'm exploring.
-- **Signal Hunt**, a small 20-second reaction game with a saved local best score.
-- A transparent roadmap of things to add next.
-- A short message to the builders, researchers, and curious people of the world.
+- A glowing quantum atom with three electron orbits
+- A field of sparkle particles
+- A scene that reacts to your mouse or finger
+- A sparkle burst on every click or tap
 
-## The build queue
+<details>
+<summary><b>🛠️ The build queue (click to open)</b></summary>
 
-These are the next pieces that would make the portfolio more complete:
+1. Real project case studies with screenshots and lessons learned
+2. Live demos and source links
+3. AI / agent experiments with notes on limitations
+4. A 3D and motion reel with shader experiments
+5. Build logs and technical write-ups
+6. Contact and social links
 
-1. Real project case studies with screenshots, architecture, and lessons learned.
-2. Live demos and direct source links.
-3. Working AI / agent experiments with notes on limitations.
-4. A 3D and motion reel with interactive scenes and shader experiments.
-5. Build logs, learning notes, and useful technical write-ups.
-6. Contact and social links.
+</details>
 
-## Project structure
-
-```text
-myproject/
-├── assets/
-│   ├── mono-banner.svg
-│   └── quantum-orbit.gif
-├── index.html
-├── design.css
-├── script.js
-└── README.md
-```
-
-## Run locally
-
-No build step or package manager is needed.
+<details>
+<summary><b>💻 Run it locally (click to open)</b></summary>
 
 ```bash
 git clone https://github.com/xAnshulx/myproject.git
@@ -68,20 +51,13 @@ cd myproject
 python -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000).
+Then open http://localhost:8000
 
-## Tech notes
+</details>
 
-- Plain HTML, CSS, and JavaScript — no framework dependency.
-- CSS keyframes create the orbital motion and responsive animation.
-- The mini-game runs entirely in the browser; its best score is stored locally.
-- The animated GIF is a decorative asset. The page remains usable if motion is reduced in system preferences.
-
-## Message to the world
+## 💬 Message to the world
 
 > I don't want to just watch the future happen. I want to help build it.
->
-> To the curious, the builders, the researchers, and the people asking better questions: let's stay open-minded, think deeply, share what we learn, and make technology worth being excited about. Big ideas are great. Useful things are better. Let's make both.
 
 ---
 
