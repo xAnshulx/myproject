@@ -137,8 +137,6 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     scheduleSignal();
 
-    // Store a fresh scheduler for each correct hit to gradually increase difficulty.
-    board.dataset.reschedule = 'true';
   };
 
   board.addEventListener('click', (event) => {
