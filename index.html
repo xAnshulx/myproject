@@ -3,92 +3,222 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="A monochrome landing-page concept built around clear typography, considered spacing, and geometric forms."
-    />
-    <meta name="theme-color" content="#f3f3f3" />
-    <title>MONO — Digital Design, Distilled</title>
+    <meta name="description" content="Anshul's corner of the internet — building, experimenting, and exploring AI, AGI, quantum computing, and 3D worlds." />
+    <meta name="theme-color" content="#080b13" />
+    <title>Anshul — Building What Comes Next</title>
+    <link rel="preload" as="image" href="assets/quantum-orbit.gif" />
     <link rel="stylesheet" href="design.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <a class="brand" href="#" aria-label="MONO home">MONO</a>
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href="#work">Explorations</a>
-          <a href="#about">Approach</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Anshul home"><span class="brand-mark">A</span><span>ANSHUL<span class="brand-dot">.</span></span></a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#frontier">The frontier</a>
+        <a href="#play">Play</a>
+        <a href="#roadmap">Next up</a>
+        <a href="#manifesto">Message</a>
+      </nav>
+      <a class="header-cta" href="https://github.com/xAnshulx" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+    </header>
 
-      <main>
-        <section class="hero">
-          <div class="hero-copy">
-            <p class="eyebrow">A MONOCHROME DESIGN STUDY</p>
-            <h1>Digital design, distilled.</h1>
-            <p class="lead">
-              A landing-page concept built around clear typography, considered
-              spacing, and expressive geometric forms. Nothing extra. Nothing
-              accidental.
-            </p>
+    <main id="top">
+      <section class="hero section-wrap">
+        <div class="hero-copy">
+          <div class="status-pill"><span class="status-pulse"></span> CURIOUS BY DEFAULT · BUILDING IN PUBLIC</div>
+          <p class="eyebrow">HELLO, INTERNET. I'M ANSHUL.</p>
+          <h1>Building at the edge of <span class="gradient-text">what's next.</span></h1>
+          <p class="hero-lead">
+            I'm into the kind of technology that makes you stop scrolling:
+            AI, the road to AGI and ASI, quantum computing, and immersive 3D.
+            I learn by building, break things to understand them, and turn
+            curiosity into experiments.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#frontier">Explore my interests <span>↓</span></a>
+            <a class="button button-ghost" href="#play">Try the mini-game <span>↗</span></a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-line"></span> LESS TALK. MORE TINKERING.</div>
+        </div>
 
-            <div class="cta-row">
-              <a class="primary-btn" href="#work">Explore the work</a>
-              <a class="secondary-btn" href="#about">The approach</a>
+        <div class="hero-stage" id="hero-stage" aria-label="Animated quantum-inspired visual">
+          <div class="stage-glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="core-ring"></div>
+          <img class="quantum-gif" src="assets/quantum-orbit.gif" alt="Animated electric-blue and violet quantum-inspired orbital core" width="128" height="115" />
+          <div class="float-label label-ai"><span class="label-dot"></span> AI / AGI / ASI</div>
+          <div class="float-label label-quantum"><span class="label-dot"></span> QUANTUM</div>
+          <div class="float-label label-3d"><span class="label-dot"></span> REAL-TIME 3D</div>
+          <div class="stage-index">FIG. 001 <span>—</span> THE NEXT FRONTIER</div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Topics">
+        <div class="ticker-track">
+          <span>ARTIFICIAL INTELLIGENCE</span><i>✳</i><span>AGI / ASI</span><i>✳</i><span>QUANTUM COMPUTING</span><i>✳</i><span>3D WORLDS</span><i>✳</i><span>CREATIVE CODE</span><i>✳</i>
+          <span>ARTIFICIAL INTELLIGENCE</span><i>✳</i><span>AGI / ASI</span><i>✳</i><span>QUANTUM COMPUTING</span><i>✳</i><span>3D WORLDS</span><i>✳</i><span>CREATIVE CODE</span><i>✳</i>
+        </div>
+      </section>
+
+      <section class="frontier section-wrap" id="frontier">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / THE FRONTIER</p>
+            <h2>Big questions.<br /><span class="muted-heading">Hands-on curiosity.</span></h2>
+          </div>
+          <p class="section-aside">Not claiming to have mastered the future. Just genuinely excited to explore it — one experiment at a time.</p>
+        </div>
+
+        <div class="interest-grid">
+          <details class="interest-card interest-featured" open>
+            <summary>
+              <span class="interest-number">01</span>
+              <span class="interest-icon">✳</span>
+              <span class="interest-title">Artificial intelligence</span>
+              <span class="interest-arrow">↗</span>
+            </summary>
+            <p>Models, agents, multimodal systems, and the craft of making useful things with machine intelligence.</p>
+            <div class="interest-tags"><span>LLMs</span><span>AI agents</span><span>Automation</span></div>
+          </details>
+          <details class="interest-card">
+            <summary>
+              <span class="interest-number">02</span>
+              <span class="interest-icon">◉</span>
+              <span class="interest-title">AGI → ASI</span>
+              <span class="interest-arrow">↗</span>
+            </summary>
+            <p>Thinking carefully about general intelligence, alignment, capabilities, and what responsible progress could look like.</p>
+            <div class="interest-tags"><span>AGI</span><span>ASI</span><span>Alignment</span></div>
+          </details>
+          <details class="interest-card">
+            <summary>
+              <span class="interest-number">03</span>
+              <span class="interest-icon">⟲</span>
+              <span class="interest-title">Quantum computing</span>
+              <span class="interest-arrow">↗</span>
+            </summary>
+            <p>A different way to compute. Exploring qubits, quantum circuits, algorithms, and the physics behind the promise.</p>
+            <div class="interest-tags"><span>Qubits</span><span>Circuits</span><span>Algorithms</span></div>
+          </details>
+          <details class="interest-card">
+            <summary>
+              <span class="interest-number">04</span>
+              <span class="interest-icon">⬡</span>
+              <span class="interest-title">3D & spatial computing</span>
+              <span class="interest-arrow">↗</span>
+            </summary>
+            <p>Procedural visuals, real-time rendering, motion, interactive scenes, and digital spaces that feel alive.</p>
+            <div class="interest-tags"><span>Three.js</span><span>Shaders</span><span>Animation</span></div>
+          </details>
+          <details class="interest-card">
+            <summary>
+              <span class="interest-number">05</span>
+              <span class="interest-icon">⌘</span>
+              <span class="interest-title">Creative engineering</span>
+              <span class="interest-arrow">↗</span>
+            </summary>
+            <p>Web technologies, open-source tools, interfaces, and small experiments that make complex ideas tangible.</p>
+            <div class="interest-tags"><span>Web</span><span>Open source</span><span>Prototyping</span></div>
+          </details>
+          <details class="interest-card">
+            <summary>
+              <span class="interest-number">06</span>
+              <span class="interest-icon">⌁</span>
+              <span class="interest-title">What's around the corner</span>
+              <span class="interest-arrow">↗</span>
+            </summary>
+            <p>Robotics, simulation, new interfaces, scientific computing, and ideas I haven't discovered yet.</p>
+            <div class="interest-tags"><span>Robotics</span><span>Simulation</span><span>Future tech</span></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="playground section-wrap" id="play">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / THE PLAYGROUND</p>
+            <h2>Catch the <span class="gradient-text">signal.</span></h2>
+          </div>
+          <p class="section-aside">A tiny reaction game. The signal jumps around — tap it before it disappears. Quick reflexes, no downloads.</p>
+        </div>
+
+        <div class="game-panel">
+          <div class="game-topline">
+            <div><span class="game-kicker">SIGNAL HUNT</span><span class="game-live"><span></span> LOCAL EXPERIMENT</span></div>
+            <div class="game-stats">
+              <div><span>SCORE</span><strong id="score">00</strong></div>
+              <div><span>TIME</span><strong id="time">20</strong></div>
+              <div><span>BEST</span><strong id="best">00</strong></div>
             </div>
           </div>
-
-          <div class="hero-visual" aria-label="Abstract geometric composition">
-            <div class="visual-card card-one"></div>
-            <div class="visual-card card-two"></div>
-            <div class="visual-card card-three"></div>
+          <div class="game-content">
+            <div class="game-board" id="game-board" aria-label="Signal hunt game board">
+              <button class="signal-cell" type="button" data-cell="0" aria-label="Signal cell 1"></button>
+              <button class="signal-cell" type="button" data-cell="1" aria-label="Signal cell 2"></button>
+              <button class="signal-cell" type="button" data-cell="2" aria-label="Signal cell 3"></button>
+              <button class="signal-cell" type="button" data-cell="3" aria-label="Signal cell 4"></button>
+              <button class="signal-cell" type="button" data-cell="4" aria-label="Signal cell 5"></button>
+              <button class="signal-cell" type="button" data-cell="5" aria-label="Signal cell 6"></button>
+              <button class="signal-cell" type="button" data-cell="6" aria-label="Signal cell 7"></button>
+              <button class="signal-cell" type="button" data-cell="7" aria-label="Signal cell 8"></button>
+              <button class="signal-cell" type="button" data-cell="8" aria-label="Signal cell 9"></button>
+              <button class="signal-cell" type="button" data-cell="9" aria-label="Signal cell 10"></button>
+              <button class="signal-cell" type="button" data-cell="10" aria-label="Signal cell 11"></button>
+              <button class="signal-cell" type="button" data-cell="11" aria-label="Signal cell 12"></button>
+              <button class="signal-cell" type="button" data-cell="12" aria-label="Signal cell 13"></button>
+              <button class="signal-cell" type="button" data-cell="13" aria-label="Signal cell 14"></button>
+              <button class="signal-cell" type="button" data-cell="14" aria-label="Signal cell 15"></button>
+              <button class="signal-cell" type="button" data-cell="15" aria-label="Signal cell 16"></button>
+            </div>
+            <div class="game-info">
+              <p class="eyebrow">20-SECOND CHALLENGE</p>
+              <h3 id="game-message" aria-live="polite">Ready when you are.</h3>
+              <p class="game-description">Hit the glowing cell to capture a signal. Every hit moves it faster. How many can you catch?</p>
+              <button class="button button-primary game-start" id="game-start" type="button">Start the hunt <span>→</span></button>
+              <p class="game-hint">TIP: YOU CAN PLAY WITH MOUSE, TOUCH, OR KEYBOARD.</p>
+            </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section id="work" class="showcase">
-          <div class="section-heading">
-            <p class="eyebrow">THREE DESIGN DIRECTIONS</p>
-            <h2>Less noise. More intention.</h2>
+      <section class="roadmap section-wrap" id="roadmap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / THE BUILD QUEUE</p>
+            <h2>Still on the <span class="muted-heading">workbench.</span></h2>
           </div>
+          <p class="section-aside">A transparent list of what would make this corner of the internet more complete. These are future additions, not finished projects.</p>
+        </div>
+        <div class="roadmap-list">
+          <div class="roadmap-item"><span class="roadmap-check">01</span><div><h3>Real project case studies</h3><p>Show the problem, approach, architecture, screenshots, and what I learned.</p></div><span class="roadmap-state">TO ADD</span></div>
+          <div class="roadmap-item"><span class="roadmap-check">02</span><div><h3>Live demos & source links</h3><p>Make experiments easy to try, inspect, fork, and build on.</p></div><span class="roadmap-state">TO ADD</span></div>
+          <div class="roadmap-item"><span class="roadmap-check">03</span><div><h3>AI / agent experiments</h3><p>Small working builds with honest notes on what works and what doesn't.</p></div><span class="roadmap-state">TO ADD</span></div>
+          <div class="roadmap-item"><span class="roadmap-check">04</span><div><h3>3D and motion reel</h3><p>Interactive scenes, animation tests, shaders, and visual experiments.</p></div><span class="roadmap-state">TO ADD</span></div>
+          <div class="roadmap-item"><span class="roadmap-check">05</span><div><h3>Build log & learning notes</h3><p>A public trail of discoveries, mistakes, technical write-ups, and useful links.</p></div><span class="roadmap-state">TO ADD</span></div>
+          <div class="roadmap-item"><span class="roadmap-check">06</span><div><h3>Contact and social links</h3><p>Add the right links so people can find the work and start a conversation.</p></div><span class="roadmap-state">TO ADD</span></div>
+        </div>
+      </section>
 
-          <div class="project-grid">
-            <article class="project-card">
-              <span>01 / FORM</span>
-              <h3>Identity</h3>
-              <p>Building a visual language through type, proportion, and contrast.</p>
-            </article>
-            <article class="project-card dark-card">
-              <span>02 / SPACE</span>
-              <h3>Web design</h3>
-              <p>Simple layouts that give content room to breathe.</p>
-            </article>
-            <article class="project-card">
-              <span>03 / FOCUS</span>
-              <h3>Art direction</h3>
-              <p>Using a restrained visual system to create a memorable point of view.</p>
-            </article>
-          </div>
-        </section>
+      <section class="manifesto section-wrap" id="manifesto">
+        <p class="eyebrow">04 / A MESSAGE TO THE WORLD</p>
+        <div class="manifesto-mark">“</div>
+        <h2>I don't want to just watch the future happen. <span class="gradient-text">I want to help build it.</span></h2>
+        <p class="manifesto-copy">To the curious, the builders, the researchers, and the people asking better questions: let's stay open-minded, think deeply, share what we learn, and make technology worth being excited about. Big ideas are great. Useful things are better. Let's make both.</p>
+        <div class="manifesto-signoff"><span class="tiny-line"></span> STAY CURIOUS. SHIP SOMETHING. REPEAT.</div>
+      </section>
+    </main>
 
-        <section id="about" class="about">
-          <div class="about-text">
-            <p class="eyebrow">THE APPROACH</p>
-            <h2>Clarity is a design decision.</h2>
-          </div>
-          <div class="about-panel">
-            <p>
-              This concept explores what happens when a small set of visual
-              rules does the heavy lifting: strong hierarchy, deliberate
-              spacing, a limited palette, and details that earn their place.
-            </p>
-          </div>
-        </section>
-      </main>
-
-      <footer id="contact" class="site-footer">
-        <p>MONOCHROME STUDY <span aria-hidden="true">/</span> 2026</p>
-      </footer>
-    </div>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">A</span><span>ANSHUL<span class="brand-dot">.</span></span></a>
+      <p>Made with curiosity, caffeine, and too many open tabs.</p>
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
+      <span class="copyright">© <span id="year">2026</span> ANSHUL</span>
+    </footer>
   </body>
 </html>
